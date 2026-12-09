@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "combatvisuals",
+  "version": "1.0.0",
+  "name": "Combat Visuals",
+  "description": "Saturation display and custom combat hitboxes. Hidden during Replay Mod playback.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.godmoder.combatvisuals.CombatVisuals"] },
+  "mixins": ["combatvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
