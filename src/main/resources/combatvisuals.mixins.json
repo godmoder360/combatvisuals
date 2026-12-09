@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.godmoder.combatvisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["DebugRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
